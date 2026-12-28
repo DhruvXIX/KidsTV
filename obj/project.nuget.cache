@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "r1kdcljaKZg=",
+  "success": true,
+  "projectFilePath": "G:\\KidsTV\\KidsTV.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dhruv\\.nuget\\packages\\libvlcsharp\\3.10.2\\libvlcsharp.3.10.2.nupkg.sha512",
+    "C:\\Users\\Dhruv\\.nuget\\packages\\libvlcsharp.wpf\\3.10.2\\libvlcsharp.wpf.3.10.2.nupkg.sha512",
+    "C:\\Users\\Dhruv\\.nuget\\packages\\videolan.libvlc.windows\\3.0.24\\videolan.libvlc.windows.3.0.24.nupkg.sha512"
+  ],
+  "logs": []
+}

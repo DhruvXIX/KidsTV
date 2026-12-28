@@ -1,0 +1,34 @@
+<Window x:Class="KidsTV.SettingsWindow" Title="TV guide (parents)" Width="860" Height="480"
+    WindowStartupLocation="CenterScreen"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <DockPanel Margin="16">
+    <TextBlock DockPanel.Dock="Top" Margin="0,0,0,8" Text="Add a show folder, then set its times (24-hour, e.g. 17:00)."/>
+    <StackPanel DockPanel.Dock="Bottom">
+      <DockPanel Margin="0,8">
+        <Button DockPanel.Dock="Left" Content="Add show folder" Click="Add" Padding="10,4"/>
+        <Button DockPanel.Dock="Left" Content="Remove selected" Click="Remove" Padding="10,4" Margin="8,0"/>
+        <Button DockPanel.Dock="Left" Content="Choose ads folder" Click="PickAds" Padding="10,4"/>
+        <Button DockPanel.Dock="Left" Content="No ads" Click="NoAds" Padding="10,4" Margin="8,0"/>
+        <TextBlock x:Name="Ads" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}"/>
+      </DockPanel>
+      <DockPanel>
+        <TextBlock Text="Parent PIN " VerticalAlignment="Center"/>
+        <TextBox x:Name="Pin" Width="80" HorizontalAlignment="Left"/>
+        <Button DockPanel.Dock="Right" Content="Save and watch" Click="SaveClick" Padding="16,6"/>
+        <Button DockPanel.Dock="Right" Content="Close Kids TV" Click="Exit" Padding="10,6" Margin="8,0"/>
+        <TextBlock/>
+      </DockPanel>
+    </StackPanel>
+    <DataGrid x:Name="Grid" AutoGenerateColumns="False" CanUserAddRows="False" CanUserSortColumns="False">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="Show name" Binding="{Binding Name}" Width="140"/>
+        <DataGridTextColumn Header="Folder" Binding="{Binding Folder}" Width="*" IsReadOnly="True"/>
+        <DataGridTextColumn Header="Starts" Binding="{Binding Start}" Width="60"/>
+        <DataGridTextColumn Header="Ends" Binding="{Binding End}" Width="60"/>
+        <DataGridTextColumn Header="Episodes a day" Binding="{Binding EpisodesPerDay}" Width="100"/>
+        <DataGridComboBoxColumn x:Name="DaysColumn" Header="Days" SelectedItemBinding="{Binding Days}" Width="100"/>
+      </DataGrid.Columns>
+    </DataGrid>
+  </DockPanel>
+</Window>
